@@ -24,5 +24,11 @@ describe('Game', () => {
 
     expect(actual).toBe('Buzz');
   });
-  
+    it('should return "Fizz" when given 6', () => {
+    const game = new Game();
+
+    const actual = game.fizzBuzz(6);
+
+    expect(actual).toBe('Fizz');
+  });
 });
