@@ -21,10 +21,16 @@
   "homepage": "https://github.com/Aymane6745/blocus#readme",
   "devDependencies": {
     "@jest/globals": "^30.5.2",
+    "@types/express": "^5.0.6",
     "@types/node": "^26.6.11",
+    "@types/supertest": "^7.2.1",
     "jest": "^30.5.2",
+    "supertest": "^7.3.2",
     "ts-jest": "^29.4.15",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
   }
 }
