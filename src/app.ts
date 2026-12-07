@@ -8,6 +8,13 @@ app.get('/health', (_request, response) => {
   response.status(200).json({ ok: true });
 });
 app.post('/students', (request, response) => {
-  response.status(201).json({ name: request.body.name });
+  const name = request.body?.name;
+
+  if (typeof name !== 'string' || name.trim() === '') {
+    response.status(400).json({ error: 'name is required' });
+    return;
+  }
+
+  response.status(201).json({ name });
 });
 export default app;

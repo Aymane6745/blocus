@@ -17,4 +17,10 @@ describe('POST /students', () => {
     expect(response.status).toBe(201);
     expect(response.body).toEqual({ name: 'Ada' });
   });
+   it('should return 400 when the name is missing', async () => {
+    const response = await request(app).post('/students').send({});
+
+    expect(response.status).toBe(400);
+    expect(response.body).toEqual({ error: 'name is required' });
+  });
 });
