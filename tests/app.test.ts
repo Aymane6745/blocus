@@ -10,3 +10,11 @@ describe('GET /health', () => {
     expect(response.body).toEqual({ ok: true });
   });
 });
+describe('POST /students', () => {
+  it('should return 201 and the name when the name is valid', async () => {
+    const response = await request(app).post('/students').send({ name: 'Ada' });
+
+    expect(response.status).toBe(201);
+    expect(response.body).toEqual({ name: 'Ada' });
+  });
+});
