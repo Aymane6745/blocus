@@ -24,3 +24,11 @@ describe('POST /students', () => {
     expect(response.body).toEqual({ error: 'name is required' });
   });
 });
+describe('Unknown route', () => {
+  it('should return 404 with an error message', async () => {
+    const response = await request(app).get('/does-not-exist');
+
+    expect(response.status).toBe(404);
+    expect(response.body).toEqual({ error: 'Unknown route' });
+  });
+});

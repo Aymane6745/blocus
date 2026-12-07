@@ -17,4 +17,7 @@ app.post('/students', (request, response) => {
 
   response.status(201).json({ name });
 });
+app.use((_request, response) => {
+  response.status(404).json({ error: 'Unknown route' });
+});
 export default app;
