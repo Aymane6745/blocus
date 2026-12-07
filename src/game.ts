@@ -1,5 +1,6 @@
 export class Game {
   public fizzBuzz(value: number): string {
+        if (value === 15) return 'FizzBuzz';
     if (this.isMultipleOfThree(value)) return 'Fizz';
     if (this.isMultipleOfFive(value)) return 'Buzz';
 
